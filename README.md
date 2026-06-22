@@ -38,9 +38,7 @@ flutter doctor
 ### 1. Clone the repo
 
 ```
-git clone https://github.com/SzabGitLrk/FYP-I_Spring26_Fall26.git
-cd FYP-I_Spring26_Fall26
-git checkout eyris
+git clone https://github.com/fizashaikh2324/Eyris.git
 cd eyris
 ```
 

@@ -166,7 +166,7 @@ So "Karachi Sadar" finds **Karachi Saddar**, "Mazar Quaid" finds **Mazar-e-Quaid
 ## Team
 
 - Project type: Final Year Project
-- Repository: [FYP-I_Spring26_Fall26](https://github.com/SzabGitLrk/FYP-I_Spring26_Fall26) (branch: `eyris`)
+- Repository: [EYRIS](https://github.com/fizashaikh2324/Eyris)
 
 ## License
 
